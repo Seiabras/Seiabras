@@ -32,3 +32,20 @@ A mesma regra do `AGENTS.md` da LinuPedia: “A autoria tem que ser sempre minha
 - **Cobrinha:** `.github/workflows/cobrinha.yml` gera o SVG todo dia e publica na branch `output` (a única branch além
   da `main`, e é do robô). As ações ficam presas pelo SHA.
 - O Los Vega na Estrada nunca diz de quem é (regra do próprio projeto).
+
+## Licença em todos os projetos (regra 15, 3/12/2026)
+
+Todo repositório tem um arquivo de licença na raiz (`LICENSE` ou `LICENSE.md`), e **nenhum permite uso comercial**:
+nada de MIT, Apache, BSD, GPL ou CC BY sem o “NC”.
+
+- **Padrão:** todos os direitos reservados. Antes de criar um projeto novo, perguntar qual licença ele leva.
+- **As opções:** todos os direitos reservados; PolyForm Noncommercial 1.0.0 (o código fica à vista para estudar e
+  alterar, sem uso comercial); CC BY-NC 4.0, CC BY-NC-SA 4.0 ou CC BY-NC-ND 4.0 para textos, fotos, arte e trabalhos.
+  Código e conteúdo podem ter licenças diferentes no mesmo repositório (como na LinuPedia).
+- **Titular:** `Luiz Matheus Moraes Vega (Seiabras)`. A exceção é o V²Tech, cujo titular é a V2 Tech Soluções Ltda.
+- **Material de terceiros** (fotos do Commons, sons, fontes, bibliotecas, enunciados de professor, marcas e personagens
+  de outros, conteúdo de cliente) continua com o dono e a licença originais; o arquivo de licença diz isso, e os
+  créditos ficam no projeto.
+- **Público ou privado é outra decisão:** antes de abrir um repositório privado, conferir o histórico inteiro de
+  commits atrás de senha, chave e dado pessoal, porque tudo que já foi commitado fica à vista.
+- A licença de cada repositório está em `linuarquivos/github/README.md` (seção “Licenças”).
